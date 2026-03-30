@@ -1,2 +1,12 @@
-# face-detection-project
-A simple face detection system using Python and OpenCV. This project detects human faces in images and highlights them with bounding boxes. It demonstrates basic computer vision techniques and is easy to run and understand for beginners.
+# Face Detection Project
+
+## Description
+This project is a simple Face Detection System using Python and OpenCV.
+
+## Features
+- Detects human faces
+- Draws bounding boxes
+
+## How to Run
+pip install opencv-python
+python main.py
